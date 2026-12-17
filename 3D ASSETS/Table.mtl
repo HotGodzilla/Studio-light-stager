@@ -1,0 +1,14 @@
+# Materials for Table.obj
+newmtl top
+Kd 0.6275 0.4863 0.3608
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl legs
+Kd 0.0980 0.1137 0.1647
+Ks 0.15 0.15 0.15
+Ns 60
+d 1.0
+illum 2
